@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"rtos_test\startup_stm32f107xc.o"
+"rtos_test\armlib_lock_glue.o"
+"rtos_test\main.o"
+"rtos_test\stm32f1xx_it.o"
+"rtos_test\stm32f1xx_hal_msp.o"
+"rtos_test\stm32f1xx_hal_timebase_tim.o"
+"rtos_test\stm32f1xx_hal_gpio_ex.o"
+"rtos_test\stm32f1xx_hal_tim.o"
+"rtos_test\stm32f1xx_hal_tim_ex.o"
+"rtos_test\stm32f1xx_hal.o"
+"rtos_test\stm32f1xx_hal_rcc.o"
+"rtos_test\stm32f1xx_hal_rcc_ex.o"
+"rtos_test\stm32f1xx_hal_gpio.o"
+"rtos_test\stm32f1xx_hal_dma.o"
+"rtos_test\stm32f1xx_hal_cortex.o"
+"rtos_test\stm32f1xx_hal_pwr.o"
+"rtos_test\stm32f1xx_hal_flash.o"
+"rtos_test\stm32f1xx_hal_flash_ex.o"
+"rtos_test\stm32f1xx_hal_exti.o"
+"rtos_test\system_stm32f1xx.o"
+--strict --scatter "RTOS_test\RTOS_test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "RTOS_test.map" -o RTOS_test\RTOS_test.axf
