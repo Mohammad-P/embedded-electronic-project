@@ -1,0 +1,26 @@
+# Build output
+Debug/
+Release/
+*.axf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.lst
+
+# Keil
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+*.uvproj
+*.dep
+
+# CubeMX temp
+*.mxproject
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
